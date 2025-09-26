@@ -1,0 +1,117 @@
+---
+import Layout from "../layouts/PageLayout.astro"
+import Section from "../components/Section.astro"
+---
+
+<Layout title="Home">
+  <div class="fixed -z-10 inset-0 border-3">
+    <canvas class="top-0 left-0 w-full z-0"></canvas>
+  </div>
+  <div class="z-10 w-full">
+    <div class="flex flex-col gap-y-4 text-xl">
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+      <h1>Hello</h1>
+    </div>
+  </div>
+
+  <div class="px-gx outline h-[150svh] bg-blue relative z-10"></div>
+  <div class="px-gx h-[400svh] relative z-10"></div>
+</Layout>
+
+<style></style>
+
+<script>
+  // Import the canvas pattern script
+  // import "../js/app.js"
+
+  const canvas = document.querySelector("canvas")
+  canvas.style.height =
+    window.outerHeight + (window.outerHeight + window.innerHeight) + "0px"
+
+  canvas.getContext("2d").fillStyle = "red"
+  canvas.getContext("2d").fillRect(0, 0, window.innerWidth, window.innerHeight)
+
+  const resizeObserver = new ResizeObserver(() => {
+    console.log("resize", window.innerHeight)
+  })
+
+  resizeObserver.observe(canvas)
+</script>
